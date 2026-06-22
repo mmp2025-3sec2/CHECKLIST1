@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CHECK LIST PRE-USO CAT 966H</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body>
+    <div class="encabezado">
+
+    <div class="logo-izq">
+        <img src="img/Logocetemin.png" class="logo">
+    </div>
+
+    <div class="titulo">
+        <h1>CHECK LIST PRE-USO</h1>
+        <h2>CARGADOR FRONTAL CAT 966H</h2>
+        <div class="control">
+            Serie: RYF01031 | Versión: 01
+        </div>
+    </div>
+
+    <div class="logo-der">
+        <img src="img/Logopersonalizado.png" class="logo-personal">
+    </div>
+
+</div>
+    </div>
+    <div class="datos">
+        <div>
+            <label>Inspector</label>
+            <input type="text" id="inspector">
+        </div>
+        <div>
+            <label>Operador</label>
+            <input type="text" id="operador">
+        </div>
+        <div>
+            <label>Fecha</label>
+            <input type="date" id="fecha">
+        </div>
+        <div>
+            <label>Horómetro</label>
+            <input type="number" id="horometro">
+        </div>
+        <div>
+            <label>Equipo</label>
+            <input type="text" id="equipo" value="CAT 966H" readonly>
+        </div>
+        <div>
+            <label>Turno</label>
+            <select id="turno">
+                <option>Día</option>
+                <option>Noche</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="leyenda">
+        <span class="normal">N = Normal</span>
+        <span class="monitoreo">M = Monitoreo</span>
+        <span class="accion">RA = Requiere Acción</span>
+        <span class="noaplica">NA = No Aplica</span>
+    </div>
+
+    <div class="barra">
+        <label>Progreso de Inspección</label>
+        <br><br>
+        <progress id="barra" value="0" max="36"></progress>
+        <span id="porcentaje">0%</span>
+    </div>
+
+    <div class="seccion">
+        INSPECCIÓN GENERAL
+    </div>
+
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Punto de Inspección</th>
+            <th class="normal">N</th>
+            <th class="monitoreo">M</th>
+            <th class="accion">RA</th>
+            <th class="noaplica">NA</th>
+            <th>Observación</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Inspeccionar chasis y estructura</td>
+            <td><input type="radio" name="i1"></td>
+            <td><input type="radio" name="i1"></td>
+            <td><input type="radio" name="i1"></td>
+            <td><input type="radio" name="i1"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Inspeccionar escalones y pasamanos</td>
+            <td><input type="radio" name="i2"></td>
+            <td><input type="radio" name="i2"></td>
+            <td><input type="radio" name="i2"></td>
+            <td><input type="radio" name="i2"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Inspeccionar cuchillas del cucharón</td>
+            <td><input type="radio" name="i3"></td>
+            <td><input type="radio" name="i3"></td>
+            <td><input type="radio" name="i3"></td>
+            <td><input type="radio" name="i3"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Inspeccionar puntos del cucharón</td>
+            <td><input type="radio" name="i4"></td>
+            <td><input type="radio" name="i4"></td>
+            <td><input type="radio" name="i4"></td>
+            <td><input type="radio" name="i4"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+        <div class="seccion">
+        MOTOR C11
+        </div>
+
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Punto de Inspección</th>
+            <th class="normal">N</th>
+            <th class="monitoreo">M</th>
+            <th class="accion">RA</th>
+            <th class="noaplica">NA</th>
+            <th>Observación</th>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Comprobar nivel de refrigerante</td>
+            <td><input type="radio" name="i5"></td>
+            <td><input type="radio" name="i5"></td>
+            <td><input type="radio" name="i5"></td>
+            <td><input type="radio" name="i5"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Comprobar nivel de aceite del motor</td>
+            <td><input type="radio" name="i6"></td>
+            <td><input type="radio" name="i6"></td>
+            <td><input type="radio" name="i6"></td>
+            <td><input type="radio" name="i6"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Verificar estado del radiador</td>
+            <td><input type="radio" name="i7"></td>
+            <td><input type="radio" name="i7"></td>
+            <td><input type="radio" name="i7"></td>
+            <td><input type="radio" name="i7"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Drenar filtro primario de combustible</td>
+            <td><input type="radio" name="i8"></td>
+            <td><input type="radio" name="i8"></td>
+            <td><input type="radio" name="i8"></td>
+            <td><input type="radio" name="i8"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>Limpiar prefiltro de aire</td>
+            <td><input type="radio" name="i9"></td>
+            <td><input type="radio" name="i9"></td>
+            <td><input type="radio" name="i9"></td>
+            <td><input type="radio" name="i9"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>Verificar correas del motor</td>
+            <td><input type="radio" name="i10"></td>
+            <td><input type="radio" name="i10"></td>
+            <td><input type="radio" name="i10"></td>
+            <td><input type="radio" name="i10"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+        <div class="seccion">
+        SISTEMA HIDRÁULICO
+        </div>
+
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Punto de Inspección</th>
+            <th class="normal">N</th>
+            <th class="monitoreo">M</th>
+            <th class="accion">RA</th>
+            <th class="noaplica">NA</th>
+            <th>Observación</th>
+        </tr>
+
+        <tr>
+            <td>11</td>
+            <td>Comprobar nivel de aceite hidráulico</td>
+            <td><input type="radio" name="i11"></td>
+            <td><input type="radio" name="i11"></td>
+            <td><input type="radio" name="i11"></td>
+            <td><input type="radio" name="i11"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>12</td>
+            <td>Verificar fugas en mangueras</td>
+            <td><input type="radio" name="i12"></td>
+            <td><input type="radio" name="i12"></td>
+            <td><input type="radio" name="i12"></td>
+            <td><input type="radio" name="i12"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>13</td>
+            <td>Movimiento del cucharón</td>
+            <td><input type="radio" name="i13"></td>
+            <td><input type="radio" name="i13"></td>
+            <td><input type="radio" name="i13"></td>
+            <td><input type="radio" name="i13"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+        <div class="seccion">
+        TRANSMISIÓN
+        </div>
+
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Punto de Inspección</th>
+            <th class="normal">N</th>
+            <th class="monitoreo">M</th>
+            <th class="accion">RA</th>
+            <th class="noaplica">NA</th>
+            <th>Observación</th>
+        </tr>
+
+        <tr>
+            <td>14</td>
+            <td>Revisar nivel de aceite de transmisión</td>
+            <td><input type="radio" name="i14"></td>
+            <td><input type="radio" name="i14"></td>
+            <td><input type="radio" name="i14"></td>
+            <td><input type="radio" name="i14"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>15</td>
+            <td>Verificar fugas de aceite</td>
+            <td><input type="radio" name="i15"></td>
+            <td><input type="radio" name="i15"></td>
+            <td><input type="radio" name="i15"></td>
+            <td><input type="radio" name="i15"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>16</td>
+            <td>Verificar cambios de marcha suaves</td>
+            <td><input type="radio" name="i16"></td>
+            <td><input type="radio" name="i16"></td>
+            <td><input type="radio" name="i16"></td>
+            <td><input type="radio" name="i16"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>17</td>
+            <td>Probar freno de estacionamiento</td>
+            <td><input type="radio" name="i17"></td>
+            <td><input type="radio" name="i17"></td>
+            <td><input type="radio" name="i17"></td>
+            <td><input type="radio" name="i17"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>18</td>
+            <td>Probar frenos de servicio</td>
+            <td><input type="radio" name="i18"></td>
+            <td><input type="radio" name="i18"></td>
+            <td><input type="radio" name="i18"></td>
+            <td><input type="radio" name="i18"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+        <div class="seccion">
+        SISTEMA ELÉCTRICO
+        </div>
+
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Punto de Inspección</th>
+            <th class="normal">N</th>
+            <th class="monitoreo">M</th>
+            <th class="accion">RA</th>
+            <th class="noaplica">NA</th>
+            <th>Observación</th>
+        </tr>
+
+        <tr>
+            <td>19</td>
+            <td>Probar batería 24 V</td>
+            <td><input type="radio" name="i19"></td>
+            <td><input type="radio" name="i19"></td>
+            <td><input type="radio" name="i19"></td>
+            <td><input type="radio" name="i19"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>20</td>
+            <td>Probar alternador</td>
+            <td><input type="radio" name="i20"></td>
+            <td><input type="radio" name="i20"></td>
+            <td><input type="radio" name="i20"></td>
+            <td><input type="radio" name="i20"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>21</td>
+            <td>Probar alarma de retroceso y bocina</td>
+            <td><input type="radio" name="i21"></td>
+            <td><input type="radio" name="i21"></td>
+            <td><input type="radio" name="i21"></td>
+            <td><input type="radio" name="i21"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>22</td>
+            <td>Verificar sistema de luces</td>
+            <td><input type="radio" name="i22"></td>
+            <td><input type="radio" name="i22"></td>
+            <td><input type="radio" name="i22"></td>
+            <td><input type="radio" name="i22"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>23</td>
+            <td>Verificar panel de instrumentos</td>
+            <td><input type="radio" name="i23"></td>
+            <td><input type="radio" name="i23"></td>
+            <td><input type="radio" name="i23"></td>
+            <td><input type="radio" name="i23"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>24</td>
+            <td>Verificar fusibles</td>
+            <td><input type="radio" name="i24"></td>
+            <td><input type="radio" name="i24"></td>
+            <td><input type="radio" name="i24"></td>
+            <td><input type="radio" name="i24"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+        <div class="seccion">
+        NEUMÁTICOS
+        </div>
+
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Punto de Inspección</th>
+            <th class="normal">N</th>
+            <th class="monitoreo">M</th>
+            <th class="accion">RA</th>
+            <th class="noaplica">NA</th>
+            <th>Observación</th>
+        </tr>
+
+        <tr>
+            <td>25</td>
+            <td>Presión de neumáticos</td>
+            <td><input type="radio" name="i25"></td>
+            <td><input type="radio" name="i25"></td>
+            <td><input type="radio" name="i25"></td>
+            <td><input type="radio" name="i25"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>26</td>
+            <td>Cortes o daños</td>
+            <td><input type="radio" name="i26"></td>
+            <td><input type="radio" name="i26"></td>
+            <td><input type="radio" name="i26"></td>
+            <td><input type="radio" name="i26"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>27</td>
+            <td>Desgaste de banda</td>
+            <td><input type="radio" name="i27"></td>
+            <td><input type="radio" name="i27"></td>
+            <td><input type="radio" name="i27"></td>
+            <td><input type="radio" name="i27"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>28</td>
+            <td>Deformaciones</td>
+            <td><input type="radio" name="i28"></td>
+            <td><input type="radio" name="i28"></td>
+            <td><input type="radio" name="i28"></td>
+            <td><input type="radio" name="i28"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+        <div class="seccion">CABINA</div>
+
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Punto de Inspección</th>
+            <th class="normal">N</th>
+            <th class="monitoreo">M</th>
+            <th class="accion">RA</th>
+            <th class="noaplica">NA</th>
+            <th>Observación</th>
+        </tr>
+
+        <tr>
+            <td>29</td>
+            <td>Limpiar ventanas</td>
+            <td><input type="radio" name="i29"></td>
+            <td><input type="radio" name="i29"></td>
+            <td><input type="radio" name="i29"></td>
+            <td><input type="radio" name="i29"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>30</td>
+            <td>Asiento del operador</td>
+            <td><input type="radio" name="i30"></td>
+            <td><input type="radio" name="i30"></td>
+            <td><input type="radio" name="i30"></td>
+            <td><input type="radio" name="i30"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>31</td>
+            <td>Inspeccionar cinturón de seguridad</td>
+            <td><input type="radio" name="i31"></td>
+            <td><input type="radio" name="i31"></td>
+            <td><input type="radio" name="i31"></td>
+            <td><input type="radio" name="i31"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>32</td>
+            <td>Inspeccionar indicadores</td>
+            <td><input type="radio" name="i32"></td>
+            <td><input type="radio" name="i32"></td>
+            <td><input type="radio" name="i32"></td>
+            <td><input type="radio" name="i32"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+        <div class="seccion">PRUEBA OPERATIVA</div>
+
+    <table>
+        <tr>
+            <th>N°</th>
+            <th>Punto de Inspección</th>
+            <th class="normal">N</th>
+            <th class="monitoreo">M</th>
+            <th class="accion">RA</th>
+            <th class="noaplica">NA</th>
+            <th>Observación</th>
+        </tr>
+
+        <tr><td>33</td>
+            <td>Arranque del motor</td>
+            <td><input type="radio" name="i33"></td>
+            <td><input type="radio" name="i33"></td>
+            <td><input type="radio" name="i33"></td>
+            <td><input type="radio" name="i33"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>34</td>
+            <td>Movimiento de implementos</td>
+            <td><input type="radio" name="i34"></td>
+            <td><input type="radio" name="i34"></td>
+            <td><input type="radio" name="i34"></td>
+            <td><input type="radio" name="i34"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>35</td>
+            <td>Dirección</td>
+            <td><input type="radio" name="i35"></td>
+            <td><input type="radio" name="i35"></td>
+            <td><input type="radio" name="i35"></td>
+            <td><input type="radio" name="i35"></td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>36</td>
+            <td>Frenos</td>
+            <td><input type="radio" name="i36"></td>
+            <td><input type="radio" name="i36"></td>
+            <td><input type="radio" name="i36"></td>
+            <td><input type="radio" name="i36"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+    <div class="seccion">
+        OBSERVACIONES GENERALES
+    </div>
+
+    <textarea
+    id="observaciones"
+    placeholder="Registrar observaciones generales de la inspección..."
+    ></textarea>
+
+    <div class="firmas">
+        <div>
+            Inspector
+            <br><br><br>
+            _________________________
+        </div>
+        <div>
+            Instructor
+            <br><br><br>
+            _________________________
+        </div>
+    </div>
+
+    <div class="botones">
+        
+        <button onclick="window.print()">Imprimir</button>
+    </div>
+
+    <script src="script.js"></script>
+    </body>
+</html>

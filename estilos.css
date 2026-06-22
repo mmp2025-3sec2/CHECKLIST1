@@ -1,0 +1,317 @@
+body{
+font-family:Arial,sans-serif;
+margin:20px;
+background:#f4f4f4;
+}
+
+.encabezado{
+    background:#003B7A; /* Azul CETEMIN */
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 25px;
+    margin-bottom:20px;
+
+    border-bottom:8px solid #FFD100; /* Amarillo CETEMIN */
+    border-radius:10px;
+}
+.logo-izq,
+.logo-der{
+    width:180px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo{
+    width:140px;
+    height:auto;
+}
+
+.logo-personal{
+    width:140px;
+    height:auto;
+}
+
+.titulo{
+    flex:1;
+    text-align:center;
+}
+.logo{
+width:220px;
+margin-right:20px;
+}
+
+.titulo{
+flex:1;
+text-align:center;
+}
+
+.titulo h1{
+margin:0;
+}
+
+.titulo h2{
+margin:5px 0;
+}
+
+.control{
+font-size:14px;
+}
+
+.datos{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin-bottom:20px;
+}
+
+.datos div{
+background:white;
+padding:10px;
+border-radius:5px;
+}
+
+input,
+select,
+textarea{
+width:100%;
+padding:6px;
+box-sizing:border-box;
+}
+
+.leyenda{
+margin-bottom:20px;
+font-weight:bold;
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+}
+
+.normal{
+background:#4CAF50;
+color:white;
+padding:5px 10px;
+}
+
+.monitoreo{
+background:#FFD966;
+padding:5px 10px;
+}
+
+.accion{
+background:#FF6666;
+color:white;
+padding:5px 10px;
+}
+
+.noaplica{
+background:white;
+border:1px solid black;
+padding:5px 10px;
+}
+
+.seccion{
+background:#E6E6E6;
+color:#003B7A;
+padding:10px;
+font-weight:bold;
+border-left:6px solid #003B7A;
+margin-top:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    table-layout:fixed;
+}
+
+th,
+td{
+border:1px solid #999;
+padding:8px;
+}
+
+th{
+text-align:center;
+}
+
+
+.barra{
+margin:20px 0;
+}
+
+progress{
+width:350px;
+height:25px;
+}
+
+textarea{
+height:120px;
+}
+
+.firmas{
+display:flex;
+justify-content:space-around;
+margin-top:40px;
+}
+
+.botones{
+text-align:center;
+margin-top:30px;
+}
+
+button{
+padding:10px 20px;
+font-size:16px;
+margin:5px;
+cursor:pointer;
+}
+
+@media print{
+
+button{
+display:none;
+}
+
+body{
+background:white;
+}
+
+}
+
+/* Columna N° */
+table th:nth-child(1),
+table td:nth-child(1){
+    width:60px;
+    text-align:center;
+}
+
+/* Punto de inspección */
+table th:nth-child(2),
+table td:nth-child(2){
+    width:auto;
+}
+
+/* N - M - RA - NA */
+table th:nth-child(3),
+table th:nth-child(4),
+table th:nth-child(5),
+table th:nth-child(6),
+table td:nth-child(3),
+table td:nth-child(4),
+table td:nth-child(5),
+table td:nth-child(6){
+    width:70px;
+    text-align:center;
+}
+
+/* Observación */
+table th:nth-child(7),
+table td:nth-child(7){
+    width:420px;
+}
+
+table td:nth-child(7) input[type="text"]{
+    width:100%;
+    height:28px;
+    box-sizing:border-box;
+}
+
+@media print {
+
+    body{
+        font-size:11px;
+    }
+
+    table{
+        width:100%;
+        table-layout:fixed;
+    }
+
+    /* N° */
+    table th:nth-child(1),
+    table td:nth-child(1){
+        width:35px;
+        text-align:center;
+    }
+
+    /* N M RA NA */
+    table th:nth-child(3),
+    table th:nth-child(4),
+    table th:nth-child(5),
+    table th:nth-child(6),
+    table td:nth-child(3),
+    table td:nth-child(4),
+    table td:nth-child(5),
+    table td:nth-child(6){
+        width:35px;
+        text-align:center;
+    }
+
+    /* Observación */
+    table th:nth-child(7),
+    table td:nth-child(7){
+        width:180px;
+    }
+
+    table td:nth-child(7) input[type="text"]{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .botones{
+        display:none;
+    }
+
+}
+
+@page{
+    size:A4 portrait;
+    margin:10mm;
+}
+@media screen and (max-width: 768px) {
+
+  body{
+    margin: 5px;
+  }
+
+  .datos{
+    grid-template-columns: 1fr;
+  }
+
+  table{
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  th, td{
+    font-size: 12px;
+    padding: 5px;
+  }
+
+  input, select, textarea{
+    font-size: 12px;
+  }
+
+  .logo{
+    width: 120px;
+  }
+  .encabezado{
+    flex-direction:column;
+    gap:10px;
+}
+
+.logo-izq,
+.logo-der{
+    width:auto;
+}
+
+.logo,
+.logo-personal{
+    width:100px;
+}
+}
